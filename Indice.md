@@ -114,3 +114,8 @@ Esto mostrara el nombre, cantidad y valor unitario de los productos.
 * [Manual del Vendedor](https://inacap.store/admin)
 
 # Uso del panel de Vendedor
+
+Para ingresar al panel del vendedor el usuario debe contar con una cuenta.  
+De no contar con una deberá registrar sus datos.  
+
+![image](https://user-images.githubusercontent.com/95506066/179425517-758dfe2c-845d-44d5-9ebc-4b4a0a8c4381.png)
