@@ -39,3 +39,6 @@ Luego de confirmar la generación de la venta el sistema despliega un panel dond
 6. Ver el total de la Venta 
 
 ![image](https://user-images.githubusercontent.com/95506066/179426035-be5e38af-36d0-49ae-8ca5-ec334c5f95ee.png)
+
+## Apartado de documentos tributarios
+
