@@ -78,7 +78,7 @@ Una vez clickee la opción el producto se eliminará del sistema.
 
 El apartado de reportes muestra el detalle de las ventas generadas por medio del sistema, identificadas por fecha.  
 De ser necesario es posible filtrar las ventas por vendedor a cargo, fecha de inicio y fecha final.  
-La vista previa del reporte indica.  
+La vista previa del reporte indica:   
 
 1. Fecha
 2. Total de Ventas del día
@@ -87,6 +87,24 @@ La vista previa del reporte indica.
 
 ![image](https://user-images.githubusercontent.com/95506066/179425097-63f3465f-bf34-419c-8263-2a8036fb3564.png)
 
+Para ingresar a una vista detallada de las ventas de esa fecha debe hacer click en "Detalle".  
+
+![image](https://user-images.githubusercontent.com/95506066/179425168-0adb8bb4-a006-4445-a446-aadf283d9b8b.png)
+
+Esto desplegará un panel que indica todas las ventas generadas en esa fecha. 
+Ordenadas en: 
+
+1. Número de Venta
+2. Fecha
+3. Tipo de Venta
+4. Vendedor 
+5. Total Neto
+6. IVA 
+7. Total
+
+![image](https://user-images.githubusercontent.com/95506066/179425195-6e0bfc2f-829b-4fd2-aff9-edf39754d145.png)
+
+Para acceder a una vista aún mas detallada el usuario deberá clickear el símbolo "<" 
 
 
 * [Manual del Vendedor](https://inacap.store/admin)
