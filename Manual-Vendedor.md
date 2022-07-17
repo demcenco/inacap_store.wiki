@@ -76,13 +76,18 @@ Al seleccionar "Imprimir" el sistema despliega la ventana de ajustes de impresi�
 En caso de seleccionar "Descargar" el sistema descarga la boleta o factura en formato pdf.  
 
 ![image](https://user-images.githubusercontent.com/95506066/179426924-568a1e25-58d6-4566-a871-5f0d81e97b5f.png)
-![image](https://user-images.githubusercontent.com/95506066/179426988-f21b837c-4643-4773-9740-bfab2ca6a56c.png)
+![image](https://user-images.githubusercontent.com/95506066/179427324-4026ba63-de60-475d-8f91-72fa7c22b67b.png)
 
 # Interfaz Vendedor 
 
 El vendedor también puede ver las ventas del día, las ventas abiertas y las ventas cerradas con su detalle.  
 
 ![image](https://user-images.githubusercontent.com/95506066/179427028-9905d9c9-2a58-4ee8-ae24-04bc734e9638.png)
+
+Si el vendedor necesitaba imprimir la boleta o factura y por descuido olvidó hacerlo puede clickear en "Ver"  
+Esto despliega la boleta o factura y vuelve a mostrar las opciones de "Imprimir" y "Descargar"
+
+![image](https://user-images.githubusercontent.com/95506066/179427306-ff81b3a8-7967-4e01-a90a-a29582c90c5a.png)
 
 
 
