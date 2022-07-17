@@ -16,4 +16,4 @@ CREATE TABLE "public"."order_product" (
     CONSTRAINT "order_price_psitive" CHECK ("price" > 0)
 ) WITH (oids = false);
 ```
-Las restricciones ```"order_amount_positive"``` y ```"order_price_psitive"``` van a verificar que la cantidad del producto y su precio siempre sean positivos, eliminando cualquier oportunidad a la inconsistencia de datos.
+Las restricciones ```"order_amount_positive"``` y ```"order_price_psitive"``` van a verificar que la cantidad del producto y su precio siempre sean positivos, eliminando cualquier posibilidad de inconsistencia de datos.
