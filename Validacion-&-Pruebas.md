@@ -5,8 +5,9 @@ Para la validación de datos usaremos métodos que restrinjan los tipos de datos
 ## SQL
 La base de datos es la responsable de almacenar los datos en formato íntegro y establecido por ella. Como ejemplo tenemos la tabla ```order_product```:
 
-```
-```CREATE TABLE "public"."order_product" (
+
+```sql
+CREATE TABLE "public"."order_product" (
     "order_product_id" bigint DEFAULT nextval('order_product_order_product_id_seq') NOT NULL,
     "product_id" integer NOT NULL,
     "order_id" integer NOT NULL,
@@ -23,7 +24,7 @@ Las restricciones ```"order_amount_positive"``` y ```"order_price_psitive"``` va
 Nuestra API sera la principal responsable de realizar la validacion y filtro de los datos, para esto utilizaremos la libreria de [validacion Yup](https://github.com/jquense/yup), la cual nos permitira validar todo el input del usuario antes de interactuar con la DB.
 
 Junto al ejemplo de SQL, aqui indicamos el formato valido que debe tener la solicitud para que sea procesada
-```
+```js
 let insertSchema = yup.object().shape({
 	order_id: yup.number().positive('El ID debe ser positivo').integer(),
 	amount: yup
@@ -38,7 +39,7 @@ let insertSchema = yup.object().shape({
 });
 ```
 Posteriormente utilizamos el esquema en nuestra ruta API para la validacion 
-```
+```js
 export async function post({ request, locals, params }) {
 	let item = await request.json();
 
