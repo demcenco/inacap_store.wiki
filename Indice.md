@@ -129,5 +129,9 @@ Una vez el usuario tenga su cuenta creada deberá ingresar sus credenciales en e
 
 y hacer click en "Ingresar" para acceder al sistema.  
 
+El apartado de Vendedor cuenta con una serie de opciones.  
+La principal es la generación de ventas la cual se indica con un gran botón que dice "Iniciar Venta".  
 
+![image](https://user-images.githubusercontent.com/95506066/179425813-7adb3f3b-c4c1-4581-a977-06b3218e686a.png)
+ 
 
