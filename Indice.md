@@ -74,8 +74,15 @@ Para eliminar un producto del inventario el usuario debe repetir los pasos del p
  
 Una vez clickee la opción el producto se eliminará del sistema. 
 
+# Reportes 
 
+El apartado de reportes muestra el detalle de las ventas generadas por medio del sistema, identificadas por fecha. 
+La vista previa del reporte indica.  
 
+1. Fecha.
+2. Total de Ventas del día
+3. Total de Boletas generadas
+4. Total de Facturas generadas 
 
 
 * [Manual del Vendedor](https://inacap.store/admin)
