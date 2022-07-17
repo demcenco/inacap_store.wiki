@@ -51,6 +51,20 @@ Para agregar un producto al inventario el usuario deberá ingresar los datos del
 
 ![image](https://user-images.githubusercontent.com/95506066/179424541-a63e010f-796e-4e36-a8a4-c3f1e27fa2dc.png)
 
+Al terminar el proceso el sistema envía visualmente una notificación dando cuenta que se ingresó el producto. 
+
+![image](https://user-images.githubusercontent.com/95506066/179424714-8ddd15ff-80df-4845-b9bf-3752a53a1130.png) 
+
+2. Editando Productos. 
+
+Para editar un producto del inventario el usuario debe usar la barra de búsqueda para buscar el producto a editar. 
+El usuario deberá desplazarse hasta las opciones.
+
+![image](https://user-images.githubusercontent.com/95506066/179424790-c50a6bca-0a88-462c-94c9-74d050212c50.png)
+
+
+
+
 
 
 * [Manual del Vendedor](https://inacap.store/admin)
