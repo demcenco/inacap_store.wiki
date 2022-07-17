@@ -91,7 +91,7 @@ Para ingresar a una vista detallada de las ventas de esa fecha debe hacer click 
 
 ![image](https://user-images.githubusercontent.com/95506066/179425168-0adb8bb4-a006-4445-a446-aadf283d9b8b.png)
 
-Esto desplegará un panel que indica todas las ventas generadas en esa fecha. 
+Esto desplegará un panel que indica todas las ventas generadas en esa fecha.   
 Ordenadas en: 
 
 1. Número de Venta
@@ -105,6 +105,10 @@ Ordenadas en:
 ![image](https://user-images.githubusercontent.com/95506066/179425195-6e0bfc2f-829b-4fd2-aff9-edf39754d145.png)
 
 Para acceder a una vista aún mas detallada el usuario deberá clickear el símbolo "<" 
+
+Esto mostrara el nombre, cantidad y valor unitario de los productos.  
+
+![image](https://user-images.githubusercontent.com/95506066/179425305-aa093374-86a3-4a40-9adf-e45650de65da.png)
 
 
 * [Manual del Vendedor](https://inacap.store/admin)
