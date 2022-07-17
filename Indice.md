@@ -112,3 +112,5 @@ Esto mostrara el nombre, cantidad y valor unitario de los productos.
 
 
 * [Manual del Vendedor](https://inacap.store/admin)
+
+# Uso del panel de Vendedor
