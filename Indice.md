@@ -115,6 +115,8 @@ Esto mostrara el nombre, cantidad y valor unitario de los productos.
 
 # Uso del panel de Vendedor
 
+## Sesión
+
 Para ingresar al panel del vendedor el usuario debe contar con una cuenta.  
 De no contar con una deberá registrar sus datos. 
 Para esto el usuario deberá dirigirse al apartado "Registrarse".   
