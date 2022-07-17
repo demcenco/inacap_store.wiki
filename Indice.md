@@ -42,7 +42,7 @@ El administrador también cuenta con la opción de cambiar el rol de un Vendedor
 
 ![image](https://user-images.githubusercontent.com/95506066/179424366-b5d7aeee-99e0-4b6f-a7bf-938490c4481c.png)
 
-#Inventario
+# Inventario
 
 El administrador podrá manejar el inventario del negocio a través del sistema. 
 1. Agregando Productos.  
