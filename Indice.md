@@ -111,45 +111,5 @@ Esto mostrara el nombre, cantidad y valor unitario de los productos.
 ![image](https://user-images.githubusercontent.com/95506066/179425305-aa093374-86a3-4a40-9adf-e45650de65da.png)
 
 
-* [Manual del Vendedor](https://inacap.store/admin)
 
-# Uso del panel de Vendedor
-
-## Sesión
-
-Para ingresar al panel del vendedor el usuario debe contar con una cuenta.  
-De no contar con una deberá registrar sus datos. 
-Para esto el usuario deberá dirigirse al apartado "Registrarse".   
-
-![image](https://user-images.githubusercontent.com/95506066/179425646-026ddb3e-65ca-465f-a9a2-08c1d66f1a97.png)
-
-![image](https://user-images.githubusercontent.com/95506066/179425517-758dfe2c-845d-44d5-9ebc-4b4a0a8c4381.png)  
-
-Una vez el usuario tenga su cuenta creada deberá ingresar sus credenciales en el apartado "Ingresar".  
-
-![image](https://user-images.githubusercontent.com/95506066/179425662-3ce66ba1-c83e-4c7a-85dd-592d2e33419e.png)  
-
-y hacer click en "Ingresar" para acceder al sistema.  
-
-# Iniciar Ventas
-
-El apartado de Vendedor cuenta con una serie de opciones.  
-La principal es la generación de ventas la cual se indica con un gran botón que dice "Iniciar Venta".  
-
-![image](https://user-images.githubusercontent.com/95506066/179425813-7adb3f3b-c4c1-4581-a977-06b3218e686a.png)
- 
-Al clickear el sistema volverá a desplegar un botón de inicio de venta, esto para evitar generar una venta por accidente.  
-
-![image](https://user-images.githubusercontent.com/95506066/179425948-98aadd8e-4c10-4eea-817f-a78ceeb45c68.png)
-
-Luego de confirmar la generación de la venta el sistema despliega un panel donde el vendedor puede:  
-
-1. Ver el detalle de la boleta
-2. Buscar los productos y agregarlos
-3. Especificar la cantidad del producto
-4. Actualizar o Eliminar el producto
-5. Ver el valor unitario del producto
-6. Ver el total de la Venta 
-
-![image](https://user-images.githubusercontent.com/95506066/179426035-be5e38af-36d0-49ae-8ca5-ec334c5f95ee.png)
 
