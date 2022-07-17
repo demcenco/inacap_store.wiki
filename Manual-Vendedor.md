@@ -62,5 +62,25 @@ El sistema notifica la venta finalizada enviando una notificación visual.
 
 ![image](https://user-images.githubusercontent.com/95506066/179426835-94b60d99-34e9-4c51-8175-3d805689e32c.png)
 
+# Impresión y descarga de Boleta o Factura post-venta
+
+El sistema permite la descarga o impresión del documento tributario generado después de la venta.  
+El usuario deberá presionar "Imprimir" o "Descargar" dependiendo del caso.  
+
+![image](https://user-images.githubusercontent.com/95506066/179426880-484a646b-5c27-4cf1-90f2-0801d90ce0c4.png)
+
+Al seleccionar "Imprimir" el sistema despliega la ventana de ajustes de impresión de la máquina.  
+
+![image](https://user-images.githubusercontent.com/95506066/179426906-a0c27276-92bb-4164-9a4d-7fbc51600b09.png)
+
+En caso de seleccionar "Descargar" el sistema descarga la boleta o factura en formato pdf.  
+
+![image](https://user-images.githubusercontent.com/95506066/179426924-568a1e25-58d6-4566-a871-5f0d81e97b5f.png)
+![image](https://user-images.githubusercontent.com/95506066/179426937-645f5a34-d9b5-4dd8-ad2c-968504bf5a8e.png)
+
+
+
+
+
 
 
