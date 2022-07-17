@@ -20,7 +20,7 @@ Al ingresar al panel de Administración contara con una diversidad de opciones, 
 
 ![image](https://user-images.githubusercontent.com/95506066/179424122-68447057-4320-46d6-bfc4-e85e4f83a888.png)
 
-#Detalle de las Opciones de Administrador.
+# Detalle de las Opciones de Administrador.
 
 # Panel de Turnos 
 
