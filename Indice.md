@@ -76,13 +76,17 @@ Una vez clickee la opción el producto se eliminará del sistema.
 
 # Reportes 
 
-El apartado de reportes muestra el detalle de las ventas generadas por medio del sistema, identificadas por fecha. 
+El apartado de reportes muestra el detalle de las ventas generadas por medio del sistema, identificadas por fecha.
+De ser necesario es posible filtrar las ventas por vendedor a cargo, fecha de inicio y fecha final.  
 La vista previa del reporte indica.  
 
-1. Fecha.
+1. Fecha
 2. Total de Ventas del día
 3. Total de Boletas generadas
 4. Total de Facturas generadas 
+
+![image](https://user-images.githubusercontent.com/95506066/179425097-63f3465f-bf34-419c-8263-2a8036fb3564.png)
+
 
 
 * [Manual del Vendedor](https://inacap.store/admin)
