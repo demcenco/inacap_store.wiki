@@ -78,7 +78,11 @@ En caso de seleccionar "Descargar" el sistema descarga la boleta o factura en fo
 ![image](https://user-images.githubusercontent.com/95506066/179426924-568a1e25-58d6-4566-a871-5f0d81e97b5f.png)
 ![image](https://user-images.githubusercontent.com/95506066/179426988-f21b837c-4643-4773-9740-bfab2ca6a56c.png)
 
+# Interfaz Vendedor 
 
+El vendedor también puede ver las ventas del día, las ventas abiertas y las ventas cerradas con su detalle.  
+
+![image](https://user-images.githubusercontent.com/95506066/179427028-9905d9c9-2a58-4ee8-ae24-04bc734e9638.png)
 
 
 
