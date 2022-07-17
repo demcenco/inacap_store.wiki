@@ -40,3 +40,22 @@ Luego de confirmar la generación de la venta el sistema despliega un panel dond
 
 ## Apartado de documentos tributarios
 
+La venta se finaliza cuando se genera un documento tributario, en este apartado el vendedor especifica el tipo  
+de documento según requiera el cliente. 
+
+![image](https://user-images.githubusercontent.com/95506066/179426687-7ac0cf69-4cd5-4914-b6c3-3b9ab5fbe3b6.png)
+
+Si es una boleta el vendedor clickea "Generar venta boleta" y la venta finaliza.  
+
+En caso de factura el vendedor deberá especificar 
+
+1. Nombre de la empresa
+2. Rut
+3. Giro 
+4. Dirección
+
+Para finalizar deberá clickear "Generar venta factura".  
+
+![image](https://user-images.githubusercontent.com/95506066/179426739-eaa3b002-b78c-4c15-9b7e-bd19c873954d.png)
+
+
