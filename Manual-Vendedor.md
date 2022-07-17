@@ -87,7 +87,7 @@ El vendedor también puede ver las ventas del día, las ventas abiertas y las ve
 Si el vendedor necesitaba imprimir la boleta o factura y por descuido olvidó hacerlo puede clickear en "Ver"  
 Esto despliega la boleta o factura y vuelve a mostrar las opciones de "Imprimir" y "Descargar"
 
-![image](https://user-images.githubusercontent.com/95506066/179427306-ff81b3a8-7967-4e01-a90a-a29582c90c5a.png)
+![image](https://user-images.githubusercontent.com/95506066/179427622-aab38b8c-47f7-4ac5-affa-e8d53c27249e.png)
 
 
 
