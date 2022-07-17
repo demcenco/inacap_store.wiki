@@ -125,3 +125,9 @@ Para esto el usuario deberá dirigirse al apartado "Registrarse".
 
 Una vez el usuario tenga su cuenta creada deberá ingresar sus credenciales en el apartado "Ingresar".  
 
+![image](https://user-images.githubusercontent.com/95506066/179425662-3ce66ba1-c83e-4c7a-85dd-592d2e33419e.png)  
+
+y hacer click en "Ingresar" para acceder al sistema.  
+
+
+
