@@ -62,6 +62,9 @@ El usuario deberá desplazarse hasta las opciones.
 
 ![image](https://user-images.githubusercontent.com/95506066/179424790-c50a6bca-0a88-462c-94c9-74d050212c50.png)
 
+Tendrá la opción de editar los datos del Producto. 
+
+![image](https://user-images.githubusercontent.com/95506066/179424841-bfd48ea2-9f78-4c11-911f-082da9ee2c3b.png)
 
 
 
