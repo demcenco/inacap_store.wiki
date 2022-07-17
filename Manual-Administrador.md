@@ -1,7 +1,3 @@
-Puntos de interés:
-
-* [Manual del Administrador](https://inacap.store/admin)
-
 # Uso del panel de Administrador
 
 Al ingresar al panel de Administración contara con una diversidad de opciones, las cuales le permitirán al usuario manejar el sistema.
