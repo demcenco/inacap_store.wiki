@@ -138,4 +138,18 @@ La principal es la generación de ventas la cual se indica con un gran botón qu
 
 ![image](https://user-images.githubusercontent.com/95506066/179425813-7adb3f3b-c4c1-4581-a977-06b3218e686a.png)
  
+Al clickear el sistema volver a desplegar un botón de inicio de venta, esto para evitar generar una venta por accidente.  
+
+![image](https://user-images.githubusercontent.com/95506066/179425948-98aadd8e-4c10-4eea-817f-a78ceeb45c68.png)
+
+Luego de confirmar la generación de la venta el sistema despliega un panel donde el vendedor puede:  
+
+1. Ver el detalle de la boleta
+2. Buscar los productos y agregarlos
+3. Especificar la cantidad del producto
+4. Actualizar o Eliminar el producto
+5. Ver el valor unitario del producto
+6. Ver el total de la Venta 
+
+![image](https://user-images.githubusercontent.com/95506066/179426035-be5e38af-36d0-49ae-8ca5-ec334c5f95ee.png)
 
