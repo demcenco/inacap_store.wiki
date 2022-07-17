@@ -67,7 +67,7 @@ El sistema notifica la venta finalizada enviando una notificación visual.
 El sistema permite la descarga o impresión del documento tributario generado después de la venta.  
 El usuario deberá presionar "Imprimir" o "Descargar" dependiendo del caso.  
 
-![image](https://user-images.githubusercontent.com/95506066/179427370-7ee70ba0-7365-4d42-93eb-282c95a5217e.png)
+![image](https://user-images.githubusercontent.com/95506066/179427552-b7da2f1e-a406-4557-8ec7-74c662950500.png)
 
 Al seleccionar "Imprimir" el sistema despliega la ventana de ajustes de impresión de la máquina.  
 
