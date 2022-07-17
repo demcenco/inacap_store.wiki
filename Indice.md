@@ -116,6 +116,12 @@ Esto mostrara el nombre, cantidad y valor unitario de los productos.
 # Uso del panel de Vendedor
 
 Para ingresar al panel del vendedor el usuario debe contar con una cuenta.  
-De no contar con una deberá registrar sus datos.  
+De no contar con una deberá registrar sus datos. 
+Para esto el usuario deberá dirigirse al apartado "Registrarse".   
 
-![image](https://user-images.githubusercontent.com/95506066/179425517-758dfe2c-845d-44d5-9ebc-4b4a0a8c4381.png)
+![image](https://user-images.githubusercontent.com/95506066/179425599-41b96d34-4eb6-49b1-95a8-545e8307e7dd.png)
+
+![image](https://user-images.githubusercontent.com/95506066/179425517-758dfe2c-845d-44d5-9ebc-4b4a0a8c4381.png)  
+
+Una vez el usuario tenga su cuenta creada deberá ingresar sus credenciales en el apartado "Ingresar".  
+
