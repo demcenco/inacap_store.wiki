@@ -58,13 +58,21 @@ Al terminar el proceso el sistema envía visualmente una notificación dando cue
 2. Editando Productos. 
 
 Para editar un producto del inventario el usuario debe usar la barra de búsqueda para buscar el producto a editar. 
-El usuario deberá desplazarse hasta las opciones.
+El usuario deberá desplazarse hasta las opciones de acción.
 
 ![image](https://user-images.githubusercontent.com/95506066/179424790-c50a6bca-0a88-462c-94c9-74d050212c50.png)
 
 Tendrá la opción de editar los datos del Producto. 
 
 ![image](https://user-images.githubusercontent.com/95506066/179424841-bfd48ea2-9f78-4c11-911f-082da9ee2c3b.png)
+
+3. Eliminando Productos. 
+
+Para eliminar un producto del inventario el usuario debe repetir los pasos del punto anterior y seleccionar la opción "Eliminar".
+
+![image](https://user-images.githubusercontent.com/95506066/179424939-6da897bd-a94f-47ee-890f-63b258d5b431.png)
+ 
+Una vez clickee la opción el producto se eliminará del sistema. 
 
 
 
