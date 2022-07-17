@@ -2,6 +2,7 @@
 
 Para la validación de datos usaremos métodos que restrinjan los tipos de datos, de esta forma abordamos el problema de forma estricta con los tipos de datos, reduciendo las pruebas y posibles errores.
 
+## SQL
 La base de datos es la responsable de almacenar los datos en formato íntegro y establecido por ella. Como ejemplo tenemos la tabla ```order_product```:
 
 ```
