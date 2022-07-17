@@ -58,4 +58,9 @@ Para finalizar deberá clickear "Generar venta factura".
 
 ![image](https://user-images.githubusercontent.com/95506066/179426739-eaa3b002-b78c-4c15-9b7e-bd19c873954d.png)
 
+El sistema notifica la venta finalizada enviando una notificación visual.  
+
+![image](https://user-images.githubusercontent.com/95506066/179426835-94b60d99-34e9-4c51-8175-3d805689e32c.png)
+
+
 
