@@ -76,7 +76,8 @@ Al seleccionar "Imprimir" el sistema despliega la ventana de ajustes de impresi√
 En caso de seleccionar "Descargar" el sistema descarga la boleta o factura en formato pdf.  
 
 ![image](https://user-images.githubusercontent.com/95506066/179426924-568a1e25-58d6-4566-a871-5f0d81e97b5f.png)
-![image](https://user-images.githubusercontent.com/95506066/179427324-4026ba63-de60-475d-8f91-72fa7c22b67b.png)
+![image](https://user-images.githubusercontent.com/95506066/179427351-6bdbdd68-f954-4403-a73d-1be630d2f15f.png)
+
 
 # Interfaz Vendedor 
 
