@@ -13,7 +13,7 @@ Al ingresar al panel de Administración contara con una diversidad de opciones, 
     1. Activar o Desactivar Vendedor
     2. Cambiar rol 
 3. Inventario
-    1. Ingreso de Productos al Inventario
+    1. Manejo de Productos del Inventario
     2. Búsqueda de Productos
 4. Reportes
     1. Detalle de Reportes
