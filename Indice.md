@@ -76,7 +76,7 @@ Una vez clickee la opción el producto se eliminará del sistema.
 
 # Reportes 
 
-El apartado de reportes muestra el detalle de las ventas generadas por medio del sistema, identificadas por fecha. 
+El apartado de reportes muestra el detalle de las ventas generadas por medio del sistema, identificadas por fecha.  
 De ser necesario es posible filtrar las ventas por vendedor a cargo, fecha de inicio y fecha final.  
 La vista previa del reporte indica.  
 
