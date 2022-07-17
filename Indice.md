@@ -138,7 +138,7 @@ La principal es la generación de ventas la cual se indica con un gran botón qu
 
 ![image](https://user-images.githubusercontent.com/95506066/179425813-7adb3f3b-c4c1-4581-a977-06b3218e686a.png)
  
-Al clickear el sistema volver a desplegar un botón de inicio de venta, esto para evitar generar una venta por accidente.  
+Al clickear el sistema volverá a desplegar un botón de inicio de venta, esto para evitar generar una venta por accidente.  
 
 ![image](https://user-images.githubusercontent.com/95506066/179425948-98aadd8e-4c10-4eea-817f-a78ceeb45c68.png)
 
