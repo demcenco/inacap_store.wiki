@@ -1,5 +1,3 @@
-* [Manual del Vendedor](https://inacap.store/admin)
-
 # Uso del panel de Vendedor
 
 ## Sesión
