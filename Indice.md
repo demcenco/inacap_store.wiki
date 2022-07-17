@@ -1,4 +1,56 @@
-Puntos de interes:
+Puntos de interés:
 
 * [Manual del Administrador](https://inacap.store/admin)
+
+# Uso del panel de Administrador
+
+Al ingresar al panel de Administración contara con una diversidad de opciones, las cuales le permitirán al usuario manejar el sistema.
+
+1. Panel de Turnos
+   1. Activar
+   2. Desactivar
+2. Panel de Vendedores
+    1. Activar o Desactivar Vendedor
+    2. Cambiar rol 
+3. Inventario
+    1. Ingreso de Productos al Inventario
+    2. Búsqueda de Productos
+4. Reportes
+    1. Detalle de Reportes
+
+![image](https://user-images.githubusercontent.com/95506066/179424122-68447057-4320-46d6-bfc4-e85e4f83a888.png)
+
+#Detalle de las Opciones de Administrador.
+
+# Panel de Turnos 
+
+En esta sección el administrador tiene control sobre el turno del día y es capaz de habilitar y deshabilitar un turno. 
+Cuando un turno esta desactivado no será posible la generación de ventas es por esto que el usuario deberá prestar atención cuando inicie o termine
+esta instancia.
+
+![image](https://user-images.githubusercontent.com/95506066/179424245-10db0379-746d-4242-8cb8-3412b52a5829.png)
+
+![image](https://user-images.githubusercontent.com/95506066/179424255-5512ed8b-33da-4252-adef-cbc97d8e69b3.png)
+
+
+# Panel Vendedores
+
+Este apartado muestra a los todos los vendedores registrados en el sistema con sus respectivos datos.   
+El administrador tendrá opción activar o desactivar un vendedor, esto según el horario del mismo.  
+Cuando un vendedor esta inactivo este no podrá ingresar al sistema. 
+El administrador también cuenta con la opción de cambiar el rol de un Vendedor en caso de cambios dentro del negocio. 
+
+![image](https://user-images.githubusercontent.com/95506066/179424366-b5d7aeee-99e0-4b6f-a7bf-938490c4481c.png)
+
+#Inventario
+
+El administrador podrá manejar el inventario del negocio a través del sistema. 
+1. Agregando Productos.  
+
+Para agregar un producto al inventario el usuario deberá ingresar los datos del producto en un formulario y clickear "Ingresar Producto". 
+
+![image](https://user-images.githubusercontent.com/95506066/179424541-a63e010f-796e-4e36-a8a4-c3f1e27fa2dc.png)
+
+
+
 * [Manual del Vendedor](https://inacap.store/admin)
